@@ -6,7 +6,7 @@ app = Ursina()
 # Step 4 (Final): Full Gameplay with Safe Animations
 # Restoring Enemies and Loot, but removing complex animations that might cause crashes.
 
-window.title = 'Escape From Duckov 3D'
+window.title = 'SouDaChe-Extraction-Template'
 window.borderless = False
 window.fullscreen = False
 window.exit_button.visible = False

@@ -1,4 +1,4 @@
-# 逃離鴨科夫 (Escape From Duckov) - Unreal Engine 5 遷移指南
+# SouDaChe-Extraction-Template (搜打徹撤離模板) - Unreal Engine 5 遷移指南
 
 這份指南將協助你將目前的 Python (Ursina) 原型重建為 Unreal Engine 5 的高品質遊戲。
 
